@@ -2835,6 +2835,58 @@ metadata:
     critic_rating: 7.3
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
+  70900:
+    title: |-
+      Initial D
+    sort_title: |-
+      Initial D
+    original_title: |-
+      Initial D 1st Stage
+    genre.sync: Action,Drama,Sports,Cars,Male Protagonist,CGI,Rural,Primarily Male Cast,Seinen,Coming of Age
+    studio: Studio Comet
+    seasons:
+      0:
+        label.remove: Score
+      1:
+        title: |-
+          Initial D
+        label: Score,Completed,2021 Winter,1998 Spring
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.7
+      2:
+        title: |-
+          Initial D SECOND STAGE
+        label: Score,Completed,1999 Fall
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 8.1
+      3:
+        title: |-
+          Initial D THIRD STAGE
+        label: Score,2001 Winter
+        label.remove: Completed,Watching,Dropped,Paused,Planning
+        user_rating: 7.8
+      4:
+        title: |-
+          Initial D FOURTH STAGE
+        label: Score,Completed,2004 Spring
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 8.0
+      5:
+        title: |-
+          Initial D Fifth Stage
+        label: Score,Completed,2012 Fall
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.9
+      6:
+        title: |-
+          Initial D Final Stage
+        label: Score,Completed,2014 Spring
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 8.1
+    audience_rating: 7.9
+    critic_rating: 8.1
+    label: Planned,Completed
+    label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
   422186:
     title: |-
       Isekai de Mofumofu Nadenade Suru Tame ni Ganbattemasu.
@@ -3568,7 +3620,7 @@ metadata:
           Kikansha no Mahou wa Tokubetsu desu 2nd Season
         label: Score,Watching,2026 Fall
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.9
+        user_rating: 7.0
     audience_rating: 6.9
     critic_rating: 7.0
     label: Airing,Watching
