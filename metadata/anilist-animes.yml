@@ -443,7 +443,7 @@ metadata:
           Aoashi 2nd Season
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.1
+        user_rating: 8.2
     audience_rating: 8.1
     critic_rating: 8.2
     label: Airing,Completed
@@ -541,7 +541,7 @@ metadata:
       Arslan Senki (TV)
     original_title: |-
       The Heroic Legend of Arslan
-    genre.sync: Action,Adventure,Drama,Fantasy,War,Military,Royal Affairs,Politics,Philosophy,Swordplay,Historical,Shounen,Male Protagonist,Slavery,Foreign
+    genre.sync: Action,Adventure,Drama,Fantasy,War,Royal Affairs,Military,Politics,Swordplay,Philosophy,Historical,Shounen,Male Protagonist,Slavery,Foreign
     studio: LIDENFILMS
     seasons:
       1:
@@ -761,7 +761,7 @@ metadata:
       Black Clover
     original_title: |-
       Black Clover
-    genre.sync: Action,Adventure,Comedy,Fantasy,Magic,Shounen,Found Family,Male Protagonist,Super Power,Ensemble Cast,Medieval,Dissociative Identities,Orphan,Revenge,Love Triangle,Demons,Elf,Politics,Estranged Family,Adoption,Reincarnation,Class Struggle,Conspiracy,Heterosexual,Swordplay,War,Episodic,Cult,Bullying,Lost Civilization
+    genre.sync: Action,Adventure,Comedy,Fantasy,Magic,Shounen,Found Family,Male Protagonist,Super Power,Ensemble Cast,Love Triangle,Medieval,Dissociative Identities,Orphan,Demons,Elf,Revenge,Estranged Family,Adoption,Reincarnation,Conspiracy,Heterosexual,Cult,Politics,Class Struggle,Bullying,Swordplay,Episodic,Lost Civilization
     studio: Studio Pierrot
     seasons:
       0:
@@ -789,7 +789,7 @@ metadata:
       Black Lagoon
     original_title: |-
       Black Lagoon
-    genre.sync: Action,Adventure,Drama,Thriller,Ensemble Cast,Crime,Guns,Seinen,Pirates,Primarily Adult Cast,Travel,Anti-Hero,Gangs,Mafia,Female Protagonist,Assassins,Foreign,Tomboy,Ships
+    genre.sync: Action,Adventure,Drama,Thriller,Ensemble Cast,Crime,Guns,Seinen,Primarily Adult Cast,Travel,Pirates,Anti-Hero,Gangs,Mafia,Female Protagonist,Assassins,Foreign,Tomboy,Ships
     studio: MADHOUSE
     seasons:
       0:
@@ -1080,8 +1080,8 @@ metadata:
           Champignon no Majo
         label: Score,Watching,2026 Winter
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.5
-    audience_rating: 6.5
+        user_rating: 6.6
+    audience_rating: 6.6
     critic_rating: 6.7
     label: Ended,Watching
     label.remove: Planned,Airing,Completed,Dropped,Paused,Planning
@@ -1732,7 +1732,7 @@ metadata:
       Dungeon Meshi
     original_title: |-
       Delicious in Dungeon
-    genre.sync: Adventure,Comedy,Fantasy,Dungeon,Food,Magic,Primarily Adult Cast,Ensemble Cast,Elf,Medieval,Environmental,Monster Girl,Dragons,Lost Civilization,Necromancy,Body Horror,Female Protagonist,Chimera
+    genre.sync: Adventure,Comedy,Fantasy,Dungeon,Food,Magic,Medieval,Primarily Adult Cast,Ensemble Cast,Elf,Environmental,Monster Girl,Dragons,Necromancy,Lost Civilization,Body Horror,Male Protagonist,Chimera
     studio: TRIGGER
     seasons:
       1:
@@ -2315,7 +2315,7 @@ metadata:
       Great Pretender
     original_title: |-
       Great Pretender
-    genre.sync: Action,Comedy,Drama,Thriller,Crime,Foreign,Anti-Hero,Primarily Adult Cast,Male Protagonist,Urban,Acting,Work,Language Barrier,Mafia,Drawing,Filmmaking,Triads,Drugs,Gangs
+    genre.sync: Action,Comedy,Drama,Thriller,Crime,Foreign,Anti-Hero,Primarily Adult Cast,Male Protagonist,Urban,Work,Acting,Guns,Language Barrier,Mafia,Drawing,Filmmaking,Triads,Drugs,Gangs
     studio: WIT STUDIO
     seasons:
       0:
@@ -2633,7 +2633,7 @@ metadata:
       Hikaru ga Shinda Natsu
     original_title: |-
       The Summer Hikaru Died
-    genre.sync: Horror,Mystery,Psychological,Supernatural,Thriller,Monster Boy,Male Protagonist,Rural,Cosmic Horror,Tragedy,Boys' Love,Urban Fantasy,Mythology,Body Horror,LGBTQ+ Themes,Primarily Teen Cast,Unrequited Love,Gods,Curses,Philosophy,Seinen,Mixed Media,School
+    genre.sync: Horror,Mystery,Psychological,Supernatural,Thriller,Monster Boy,Male Protagonist,Rural,Cosmic Horror,Tragedy,Urban Fantasy,Mythology,Body Horror,Primarily Teen Cast,Unrequited Love,Gods,Curses,Philosophy,Seinen,Mixed Media,School
     studio: CygamesPictures
     seasons:
       1:
@@ -3222,7 +3222,7 @@ metadata:
       Kami no Tou: Tower of God
     original_title: |-
       Tower of God
-    genre.sync: Action,Adventure,Drama,Fantasy,Mystery,Tragedy,Super Power,Male Protagonist,Survival,Conspiracy,Magic,Ensemble Cast,Cultivation,Revenge,Shounen,Battle Royale,Coming of Age
+    genre.sync: Action,Adventure,Drama,Fantasy,Mystery,Tragedy,Super Power,Male Protagonist,Survival,Conspiracy,Magic,Ensemble Cast,Cultivation,Shounen,Battle Royale,Revenge,Coming of Age
     studio: Telecom Animation Film
     seasons:
       1:
@@ -3388,7 +3388,7 @@ metadata:
       Katanagatari
     original_title: |-
       Katanagatari
-    genre.sync: Action,Adventure,Romance,Swordplay,Martial Arts,Tragedy,Historical,Samurai,Heterosexual,Travel,Philosophy,Revenge,Gore,Male Protagonist,Ninja,Female Protagonist,Meta,Anachronism,Episodic,Politics,Tsundere
+    genre.sync: Action,Adventure,Romance,Swordplay,Martial Arts,Tragedy,Historical,Samurai,Revenge,Travel,Philosophy,Heterosexual,Gore,Male Protagonist,Ninja,Female Protagonist,Meta,Anachronism,Episodic,Politics,Tsundere
     studio: WHITE FOX
     seasons:
       1:
@@ -3606,7 +3606,7 @@ metadata:
       Kikansha no Mahou wa Tokubetsu desu
     original_title: |-
       A Returner's Magic Should Be Special
-    genre.sync: Action,Adventure,Fantasy,Magic,School,Age Regression,Class Struggle,Male Protagonist,Time Manipulation,Swordplay
+    genre.sync: Action,Adventure,Fantasy,Magic,School,Age Regression,Class Struggle,Primarily Teen Cast,Male Protagonist,Time Manipulation,Swordplay
     studio: Arvo Animation
     seasons:
       1:
@@ -3632,7 +3632,7 @@ metadata:
       Kill Ao
     original_title: |-
       Kill Blue
-    genre.sync: Action,Comedy,Guns,School,Age Regression,Assassins,Shounen,Fake Relationship,School Club,Urban,Rehabilitation,Surreal Comedy,Age Gap,Kuudere,Crime
+    genre.sync: Action,Comedy,School,Age Regression,Assassins,Guns,Shounen,Fake Relationship,Male Protagonist,School Club,Surreal Comedy,Unrequited Love,Age Gap,Heterosexual,Primarily Child Cast,Kuudere,Criminal Organization,Urban
     studio: CUE
     seasons:
       1:
@@ -4034,7 +4034,7 @@ metadata:
       Kore Kaite Shine
     original_title: |-
       Draw This, Then Die!
-    genre.sync: Comedy,Slice of Life,Writing,Drawing,Primarily Female Cast,Female Protagonist,Otaku Culture,Teacher,School Club,Primarily Teen Cast,Cute Girls Doing Cute Things,Coming of Age
+    genre.sync: Comedy,Slice of Life,Writing,Drawing,Primarily Female Cast,Female Protagonist,Otaku Culture,Teacher,School Club,Coming of Age,Primarily Teen Cast,Cute Girls Doing Cute Things
     studio: Shin-Ei Animation
     seasons:
       1:
@@ -4222,8 +4222,8 @@ metadata:
           Let's Go Kaikigumi
         label: Score,2026 Summer
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 6.4
-    audience_rating: 6.4
+        user_rating: 6.5
+    audience_rating: 6.5
     critic_rating: 7.0
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
@@ -4434,8 +4434,8 @@ metadata:
           Mahouka Koukou no Yuutousei
         label: Score,Completed,2021 Summer
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.4
-    audience_rating: 6.4
+        user_rating: 6.5
+    audience_rating: 6.5
     critic_rating: 6.7
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -4606,8 +4606,8 @@ metadata:
           Mao
         label: Score,Watching,2026 Spring
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.6
-    audience_rating: 6.6
+        user_rating: 6.7
+    audience_rating: 6.7
     critic_rating: 7.0
     label: Ended,Watching
     label.remove: Planned,Airing,Completed,Dropped,Paused,Planning
@@ -4888,7 +4888,7 @@ metadata:
       Mujikaku Seijo wa Kyou mo Muishiki ni Chikara wo Tare Nagasu
     original_title: |-
       The Oblivious Saint Can't Contain Her Power
-    genre.sync: Drama,Fantasy,Romance,Arranged Marriage,Religion,Shoujo,Female Protagonist
+    genre.sync: Drama,Fantasy,Romance,Arranged Marriage,Religion,Female Protagonist
     studio: Magic Bus
     seasons:
       1:
@@ -4908,7 +4908,7 @@ metadata:
       Mushoku Tensei: Isekai Ittara Honki Dasu
     original_title: |-
       Mushoku Tensei: Jobless Reincarnation
-    genre.sync: Adventure,Drama,Ecchi,Fantasy,Isekai,Reincarnation,Male Protagonist,Magic,Rehabilitation,Coming of Age,Virginity,Hypersexuality,Travel,Age Regression,Heterosexual,Female Harem,Nudity,Family Life,Primarily Child Cast,Hikikomori,Medieval,Rape
+    genre.sync: Adventure,Drama,Ecchi,Fantasy,Isekai,Reincarnation,Magic,Male Protagonist,Rehabilitation,Coming of Age,Virginity,Hypersexuality,Travel,Age Regression,Heterosexual,Female Harem,Nudity,Family Life,Primarily Child Cast,Hikikomori,Medieval,Rape
     studio: Studio Bind
     seasons:
       0:
@@ -5467,7 +5467,7 @@ metadata:
       Overlord
     original_title: |-
       Overlord
-    genre.sync: Action,Adventure,Fantasy,Isekai,Anti-Hero,Skeleton,Ensemble Cast,Virtual World,Kingdom Management,Male Protagonist,Medieval,Magic,Necromancy,Primarily Adult Cast,Demons,Succubus,Yandere,Video Games
+    genre.sync: Action,Adventure,Fantasy,Isekai,Anti-Hero,Skeleton,Ensemble Cast,Virtual World,Kingdom Management,Male Protagonist,Medieval,Magic,Necromancy,Demons,Primarily Adult Cast,Succubus,Video Games,Yandere
     studio: MADHOUSE
     seasons:
       1:
@@ -5655,7 +5655,7 @@ metadata:
       Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku
     original_title: |-
       From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage
-    genre.sync: Action,Adventure,Fantasy,Slavery,Reincarnation,Magic,School,Estranged Family,Male Protagonist,Isekai,Nudity
+    genre.sync: Action,Adventure,Fantasy,Slavery,Reincarnation,Magic,School,Estranged Family,Isekai,Male Protagonist,Female Harem,Nudity
     studio: EMT Squared
     seasons:
       1:
@@ -5787,7 +5787,7 @@ metadata:
       ReLIFE
     original_title: |-
       ReLIFE
-    genre.sync: Comedy,Drama,Romance,Slice of Life,Rehabilitation,Age Regression,School,Memory Manipulation,Male Protagonist,Heterosexual,Primarily Teen Cast,Coming of Age,Seinen,Hikikomori,Kuudere
+    genre.sync: Comedy,Drama,Romance,Slice of Life,Rehabilitation,Age Regression,School,Memory Manipulation,Male Protagonist,Heterosexual,Primarily Teen Cast,Coming of Age,Kuudere,Seinen,Hikikomori,Tsundere
     studio: TMS Entertainment
     seasons:
       0:
@@ -6145,7 +6145,7 @@ metadata:
       Sayonara Lara
     original_title: |-
       Goodbye, Lara
-    genre.sync: Drama,Fantasy,Romance,Mermaid,Female Protagonist,Fairy Tale,Coastal,Urban Fantasy,Curses,Coming of Age,Interspecies,Reincarnation,Time Skip,Tragedy,Magic,Philosophy
+    genre.sync: Drama,Fantasy,Romance,Mermaid,Female Protagonist,Fairy Tale,Coastal,Urban Fantasy,Curses,Coming of Age,Interspecies,Reincarnation,Time Skip,Tragedy,Philosophy,Magic,Shapeshifting
     studio: Kinema Citrus
     seasons:
       1:
@@ -6165,7 +6165,7 @@ metadata:
       Seihantai na Kimi to Boku
     original_title: |-
       You and I Are Polar Opposites
-    genre.sync: Comedy,Romance,Slice of Life,Heterosexual,Ensemble Cast,School,Primarily Teen Cast,Coming of Age,Iyashikei,Kuudere,Female Protagonist,Gyaru,Urban
+    genre.sync: Comedy,Romance,Slice of Life,Heterosexual,Ensemble Cast,School,Coming of Age,Primarily Teen Cast,Iyashikei,Female Protagonist,Kuudere,Gyaru,Urban
     studio: Lapin Track
     seasons:
       1:
@@ -6191,7 +6191,7 @@ metadata:
       Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi
     original_title: |-
       The Great Cleric
-    genre.sync: Adventure,Comedy,Fantasy,Magic,Work,Isekai,Medicine,Nekomimi,Martial Arts,Reincarnation,Time Skip,Cultivation,Dungeon,Anthropomorphism,Tsundere,Male Protagonist,Kemonomimi
+    genre.sync: Adventure,Comedy,Fantasy,Magic,Work,Medicine,Isekai,Martial Arts,Reincarnation,Cultivation,Nekomimi,Time Skip,Dungeon,Kemonomimi,Tsundere,Anthropomorphism,Male Protagonist
     studio: CLOUDHEARTS
     seasons:
       1:
@@ -6237,7 +6237,7 @@ metadata:
       Seitokai Yakuindomo
     original_title: |-
       Seitokai Yakuindomo
-    genre.sync: Comedy,Slice of Life,School,Primarily Female Cast,Heterosexual,School Club,Parody,Ensemble Cast,Male Protagonist,Episodic,Shounen,Primarily Teen Cast
+    genre.sync: Comedy,Slice of Life,School,Heterosexual,School Club,Primarily Female Cast,Parody,Ensemble Cast,Male Protagonist,Episodic,Shounen,Primarily Teen Cast
     studio: GoHands
     seasons:
       0:
@@ -6482,14 +6482,14 @@ metadata:
         user_rating: 8.3
       4:
         title: |-
-          Shiguang Dailiren III Part 1
+          Shiguang Dailiren III Part One
         label: Score,2026 Summer
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 8.5
     audience_rating: 8.5
     critic_rating: 8.5
-    label: Ended,Dropped
-    label.remove: Planned,Airing,Completed,Watching,Paused,Planning
+    label: Planned,Dropped
+    label.remove: Airing,Ended,Completed,Watching,Paused,Planning
   449857:
     title: |-
       Shin Samurai-den YAIBA
@@ -6811,7 +6811,7 @@ metadata:
       Sousou no Frieren
     original_title: |-
       Frieren: Beyond Journey’s End
-    genre.sync: Adventure,Drama,Fantasy,Travel,Magic,Elf,Female Protagonist,Philosophy,Medieval,Time Skip,Found Family,Kuudere,Demons,Shounen,Foreign
+    genre.sync: Adventure,Drama,Fantasy,Travel,Magic,Elf,Female Protagonist,Philosophy,Medieval,Time Skip,Found Family,Episodic,Kuudere,Demons,Foreign,Shounen
     studio: MADHOUSE
     seasons:
       1:
@@ -6871,7 +6871,7 @@ metadata:
       Steins;Gate
     original_title: |-
       Steins;Gate
-    genre.sync: Drama,Psychological,Sci-Fi,Thriller,Time Manipulation,Time Loop,Alternate Universe,Conspiracy,Tragedy,Memory Manipulation,Male Protagonist,Urban,Gore,Dystopian,Primarily Adult Cast,Chuunibyou,Dissociative Identities,Cosmic Horror,Tsundere,Otaku Culture,Heterosexual
+    genre.sync: Drama,Psychological,Sci-Fi,Thriller,Time Manipulation,Alternate Universe,Time Loop,Conspiracy,Tragedy,Memory Manipulation,Male Protagonist,Urban,Dystopian,Primarily Adult Cast,Chuunibyou,Dissociative Identities,Cosmic Horror,Tsundere,Otaku Culture,Heterosexual
     studio: WHITE FOX
     seasons:
       0:
@@ -6965,8 +6965,8 @@ metadata:
           Suterare Seijo no Isekai Gohantabi: Kakure Skill de Camping Car wo Shoukan Shimashita
         label: Score,Watching,2026 Summer
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.3
-    audience_rating: 6.3
+        user_rating: 6.4
+    audience_rating: 6.4
     critic_rating: 6.4
     label: Ended,Watching
     label.remove: Planned,Airing,Completed,Dropped,Paused,Planning
@@ -7017,7 +7017,7 @@ metadata:
       Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai
     original_title: |-
       Young Ladies Don't Play Fighting Games
-    genre.sync: Drama,Video Games,Female Protagonist,Primarily Female Cast,E-Sports,Primarily Teen Cast,Yuri,Advertisement,Boarding School,Ojou-sama
+    genre.sync: Drama,Video Games,Female Protagonist,Primarily Female Cast,E-Sports,Primarily Teen Cast,Advertisement,Yuri,Boarding School,Ojou-sama
     studio: diomedéa
     seasons:
       1:
@@ -7275,7 +7275,7 @@ metadata:
       Tensei Shitara Ken Deshita
     original_title: |-
       Reincarnated as a Sword
-    genre.sync: Action,Adventure,Fantasy,Swordplay,Nekomimi,Reincarnation,Orphan,Isekai,Female Protagonist,Found Family,Medieval,Magic,Kemonomimi,Class Struggle,Dungeon
+    genre.sync: Action,Adventure,Fantasy,Swordplay,Nekomimi,Reincarnation,Orphan,Isekai,Female Protagonist,Medieval,Found Family,Magic,Kemonomimi,Class Struggle,Dungeon
     studio: C2C
     seasons:
       1:
@@ -7381,7 +7381,7 @@ metadata:
       The Fable
     original_title: |-
       The Fable
-    genre.sync: Action,Comedy,Drama,Romance,Thriller,Seinen,Yakuza,Work,Primarily Adult Cast,Assassins,Urban,Crime,Guns,Surreal Comedy,Male Protagonist,Anti-Hero,Martial Arts,Heterosexual,Found Family,Revenge
+    genre.sync: Action,Comedy,Drama,Romance,Thriller,Seinen,Yakuza,Work,Primarily Adult Cast,Assassins,Urban,Crime,Surreal Comedy,Guns,Anti-Hero,Male Protagonist,Heterosexual,Found Family,Martial Arts,Revenge,Acrobatics
     studio: Tezuka Productions
     seasons:
       1:
@@ -7501,7 +7501,7 @@ metadata:
           Tokyo Revengers: Santen Sensou-hen
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.7
+        user_rating: 7.8
     audience_rating: 7.7
     critic_rating: 7.8
     label: Airing,Completed
@@ -7751,8 +7751,8 @@ metadata:
           Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru
         label: Score,Watching,2026 Summer
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.7
-    audience_rating: 6.7
+        user_rating: 6.8
+    audience_rating: 6.8
     critic_rating: 6.8
     label: Airing,Watching
     label.remove: Planned,Ended,Completed,Dropped,Paused,Planning
@@ -7884,7 +7884,7 @@ metadata:
           Uchuu Senkan Yamato 2202: Ai no Senshi-tachi
         label: Score,2017 Winter
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.4
+        user_rating: 7.5
       3:
         title: |-
           Uchuu Senkan Yamato 2205: Aratanaru Tabidachi
@@ -8378,7 +8378,7 @@ metadata:
           Yi Ren Zhi Xia 3
         label: Score,Completed,2020 Spring
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.7
+        user_rating: 6.6
       4:
         title: |-
           Yi Ren Zhi Xia 4
@@ -8390,7 +8390,7 @@ metadata:
           Yi Ren Zhi Xia 5
         label: Score,Completed,2023 Winter
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.6
+        user_rating: 6.7
       6:
         title: |-
           Yi Ren Zhi Xia 6
@@ -8454,7 +8454,7 @@ metadata:
       Yoru no Kurage wa Oyogenai
     original_title: |-
       Jellyfish Can’t Swim in the Night
-    genre.sync: Drama,Music,Slice of Life,Female Protagonist,Primarily Female Cast,Primarily Teen Cast,Coming of Age,Drawing,Urban,Band,Idol,Cute Girls Doing Cute Things,Hikikomori,LGBTQ+ Themes
+    genre.sync: Drama,Music,Slice of Life,Female Protagonist,Primarily Female Cast,Primarily Teen Cast,Coming of Age,Drawing,Urban,Band,Idol,Cute Girls Doing Cute Things,Hikikomori
     studio: Doga Kobo
     seasons:
       1:
@@ -8622,7 +8622,7 @@ metadata:
       Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku
     original_title: |-
       Sentenced to Be a Hero
-    genre.sync: Action,Drama,Fantasy,Medieval,Conspiracy,Male Protagonist,Demons,Anti-Hero,Gods,Revenge,Gore,Ensemble Cast,Tragedy,Crime,Military,Cosmic Horror,Body Horror,Swordplay
+    genre.sync: Action,Drama,Fantasy,Medieval,Conspiracy,Male Protagonist,Demons,Anti-Hero,Gods,Revenge,Gore,Ensemble Cast,Spearplay,Tragedy,Crime,Military,Cosmic Horror,Body Horror,Swordplay
     studio: Studio KAI
     seasons:
       1:
