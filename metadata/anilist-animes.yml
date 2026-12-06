@@ -1574,7 +1574,7 @@ metadata:
         label.remove: Completed,Dropped,Paused,Planning
         user_rating: 8.1
     audience_rating: 8.1
-    critic_rating: 8.1
+    critic_rating: 8.2
     label: Airing,Watching
     label.remove: Planned,Ended,Dropped,Paused,Planning
   411393:
@@ -3622,7 +3622,7 @@ metadata:
         label.remove: Completed,Dropped,Paused,Planning
         user_rating: 7.0
     audience_rating: 6.9
-    critic_rating: 7.0
+    critic_rating: 6.9
     label: Airing,Watching
     label.remove: Planned,Ended,Dropped,Paused,Planning
   467414:
@@ -4416,7 +4416,7 @@ metadata:
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.0
     audience_rating: 7.0
-    critic_rating: 7.3
+    critic_rating: 7.2
     label: Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
   394013:
@@ -7197,7 +7197,7 @@ metadata:
           Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season
         label: Score,Watching,2026 Fall
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.9
+        user_rating: 6.8
     audience_rating: 7.1
     critic_rating: 7.3
     label: Airing,Watching
