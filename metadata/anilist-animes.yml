@@ -2862,8 +2862,8 @@ metadata:
       3:
         title: |-
           Initial D THIRD STAGE
-        label: Score,2001 Winter
-        label.remove: Completed,Watching,Dropped,Paused,Planning
+        label: Score,Completed,2001 Winter
+        label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.8
       4:
         title: |-
@@ -4022,8 +4022,8 @@ metadata:
           Koori no Jouheki 2nd Season
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.2
-    audience_rating: 8.2
+        user_rating: 8.3
+    audience_rating: 8.3
     critic_rating: 8.3
     label: Airing
     label.remove: Planned,Ended,Completed,Watching,Dropped,Paused,Planning
