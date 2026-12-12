@@ -1947,50 +1947,6 @@ metadata:
     critic_rating: 8.4
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
-  289909:
-    title: |-
-      Shokugeki no Souma
-    sort_title: |-
-      Shokugeki no Souma
-    original_title: |-
-      Food Wars!
-    genre.sync: Comedy,Ecchi,Food,Male Protagonist,Primarily Teen Cast,Shounen,School,Nudity,Tsundere
-    studio: J.C.STAFF
-    seasons:
-      1:
-        title: |-
-          Shokugeki no Souma
-        label: Score,Completed,2015 Spring
-        label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.8
-      2:
-        title: |-
-          Shokugeki no Souma: Ni no Sara
-        label: Score,Completed,2016 Summer
-        label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.8
-      3:
-        title: |-
-          Shokugeki no Souma: San no Sara
-        label: Score,Completed,2018 Spring,2017 Fall
-        label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.8
-      4:
-        title: |-
-          Shokugeki no Souma: Shin no Sara
-        label: Score,Completed,2019 Fall
-        label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.6
-      5:
-        title: |-
-          Shokugeki no Souma: Gou no Sara
-        label: Score,Completed,2020 Spring
-        label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.1
-    audience_rating: 7.6
-    critic_rating: 7.8
-    label: Ended,Completed
-    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   467641:
     title: |-
       Fujimoto Tatsuki 17-26
@@ -6676,6 +6632,50 @@ metadata:
     critic_rating: 6.8
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
+  289909:
+    title: |-
+      Shokugeki no Souma
+    sort_title: |-
+      Shokugeki no Souma
+    original_title: |-
+      Food Wars!
+    genre.sync: Comedy,Ecchi,Food,Male Protagonist,Primarily Teen Cast,Shounen,School,Nudity,Tsundere
+    studio: J.C.STAFF
+    seasons:
+      1:
+        title: |-
+          Shokugeki no Souma
+        label: Score,Completed,2015 Spring
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.8
+      2:
+        title: |-
+          Shokugeki no Souma: Ni no Sara
+        label: Score,Completed,2016 Summer
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.8
+      3:
+        title: |-
+          Shokugeki no Souma: San no Sara
+        label: Score,Completed,2018 Spring,2017 Fall
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.8
+      4:
+        title: |-
+          Shokugeki no Souma: Shin no Sara
+        label: Score,Completed,2019 Fall
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.6
+      5:
+        title: |-
+          Shokugeki no Souma: Gou no Sara
+        label: Score,Completed,2020 Spring
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 7.1
+    audience_rating: 7.6
+    critic_rating: 7.8
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   332983:
     title: |-
       Shoujo Shuumatsu Ryokou
@@ -8388,13 +8388,13 @@ metadata:
       2:
         title: |-
           Yasei no Last Boss ga Arawareta! 2nd Season
-        label: Score,Watching,2026 Fall
-        label.remove: Completed,Dropped,Paused,Planning
+        label: Score,Completed,2026 Fall
+        label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.4
     audience_rating: 7.4
     critic_rating: 7.5
-    label: Airing,Watching
-    label.remove: Planned,Ended,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   313488:
     title: |-
       Yi Ren Zhi Xia
