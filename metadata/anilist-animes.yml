@@ -6135,7 +6135,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 7.0
     audience_rating: 6.8
-    critic_rating: 7.0
+    critic_rating: 6.9
     label: Airing,Completed
     label.remove: Planned,Ended,Watching,Dropped,Paused,Planning
   450228:
@@ -7191,7 +7191,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 8.3
     audience_rating: 8.3
-    critic_rating: 8.4
+    critic_rating: 8.3
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   400961:
@@ -7239,13 +7239,13 @@ metadata:
       3:
         title: |-
           Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season
-        label: Score,Watching,2026 Fall
-        label.remove: Completed,Dropped,Paused,Planning
+        label: Score,Completed,2026 Fall
+        label.remove: Watching,Dropped,Paused,Planning
         user_rating: 6.8
     audience_rating: 7.1
     critic_rating: 7.3
-    label: Airing,Watching
-    label.remove: Planned,Ended,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   423362:
     title: |-
       Tensei Oujo to Tensai Reijou no Mahou Kakumei
@@ -8254,7 +8254,7 @@ metadata:
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 8.2
     audience_rating: 7.8
-    critic_rating: 8.0
+    critic_rating: 7.9
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   341425:
@@ -8392,7 +8392,7 @@ metadata:
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.4
     audience_rating: 7.4
-    critic_rating: 7.5
+    critic_rating: 7.6
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   313488:
