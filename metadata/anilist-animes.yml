@@ -5460,6 +5460,26 @@ metadata:
     critic_rating: 7.4
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
+  478752:
+    title: |-
+      Tempal: Item no Chikara
+    sort_title: |-
+      Tempal: Item no Chikara
+    original_title: |-
+      Overgeared
+    genre.sync: Action,Adventure,Comedy,Fantasy,Virtual World,Slapstick,Male Protagonist,Video Games,Primarily Adult Cast,Swordplay,Magic
+    studio: J.C.STAFF
+    seasons:
+      1:
+        title: |-
+          Tempal: Item no Chikara
+        label: Score,2026 Fall
+        label.remove: Completed,Watching,Dropped,Paused,Planning
+        user_rating: 8.0
+    audience_rating: 8.0
+    critic_rating: 7.8
+    label: Ended
+    label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   294002:
     title: |-
       Overlord
@@ -7336,8 +7356,8 @@ metadata:
         user_rating: 7.5
     audience_rating: 7.4
     critic_rating: 7.5
-    label: Airing,Watching
-    label.remove: Planned,Ended,Dropped,Paused,Planning
+    label: Ended,Watching
+    label.remove: Planned,Airing,Dropped,Paused,Planning
   352408:
     title: |-
       Tensei Shitara Slime Datta Ken
