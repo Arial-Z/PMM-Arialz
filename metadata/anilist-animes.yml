@@ -4022,8 +4022,8 @@ metadata:
           Koori no Jouheki 2nd Season
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.3
-    audience_rating: 8.3
+        user_rating: 8.4
+    audience_rating: 8.4
     critic_rating: 8.3
     label: Airing
     label.remove: Planned,Ended,Completed,Watching,Dropped,Paused,Planning
@@ -5458,26 +5458,6 @@ metadata:
         user_rating: 7.4
     audience_rating: 7.4
     critic_rating: 7.4
-    label: Ended
-    label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
-  478752:
-    title: |-
-      Tempal: Item no Chikara
-    sort_title: |-
-      Tempal: Item no Chikara
-    original_title: |-
-      Overgeared
-    genre.sync: Action,Adventure,Comedy,Fantasy,Virtual World,Slapstick,Male Protagonist,Video Games,Primarily Adult Cast,Swordplay,Magic
-    studio: J.C.STAFF
-    seasons:
-      1:
-        title: |-
-          Tempal: Item no Chikara
-        label: Score,2026 Fall
-        label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.0
-    audience_rating: 8.0
-    critic_rating: 7.8
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   294002:
@@ -7152,6 +7132,26 @@ metadata:
     critic_rating: 7.1
     label: AA Winner,Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
+  478752:
+    title: |-
+      Tempal: Item no Chikara
+    sort_title: |-
+      Tempal: Item no Chikara
+    original_title: |-
+      Overgeared
+    genre.sync: Action,Adventure,Comedy,Fantasy,Virtual World,Slapstick,Male Protagonist,Video Games,Primarily Adult Cast,Swordplay,Magic
+    studio: J.C.STAFF
+    seasons:
+      1:
+        title: |-
+          Tempal: Item no Chikara
+        label: Score,2026 Fall
+        label.remove: Completed,Watching,Dropped,Paused,Planning
+        user_rating: 8.0
+    audience_rating: 8.0
+    critic_rating: 7.8
+    label: Ended
+    label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   80096:
     title: |-
       Tengen Toppa Gurren Lagann
