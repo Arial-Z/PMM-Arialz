@@ -5718,8 +5718,8 @@ metadata:
         user_rating: 7.9
     audience_rating: 7.8
     critic_rating: 7.8
-    label: Airing
-    label.remove: Planned,Ended,Completed,Watching,Dropped,Paused,Planning
+    label: Ended
+    label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   305089:
     title: |-
       Re:Zero kara Hajimeru Isekai Seikatsu
