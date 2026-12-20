@@ -446,8 +446,8 @@ metadata:
         user_rating: 8.2
     audience_rating: 8.1
     critic_rating: 8.2
-    label: Airing,Completed
-    label.remove: Planned,Ended,Watching,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   453846:
     title: |-
       Apocalypse Hotel
@@ -751,7 +751,7 @@ metadata:
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.2
     audience_rating: 7.2
-    critic_rating: 7.4
+    critic_rating: 7.3
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   331753:
@@ -2181,7 +2181,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 8.3
     audience_rating: 8.3
-    critic_rating: 8.4
+    critic_rating: 8.3
     label: Planned
     label.remove: Airing,Ended,Completed,Watching,Dropped,Paused,Planning
   350166:
@@ -4024,7 +4024,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 8.4
     audience_rating: 8.4
-    critic_rating: 8.3
+    critic_rating: 8.4
     label: Airing
     label.remove: Planned,Ended,Completed,Watching,Dropped,Paused,Planning
   461714:
@@ -4184,7 +4184,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 8.5
     audience_rating: 8.7
-    critic_rating: 8.8
+    critic_rating: 8.7
     label: AA Winner,Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
   318895:
@@ -5757,7 +5757,7 @@ metadata:
         label.remove: Completed,Dropped,Paused,Planning
         user_rating: 9.0
     audience_rating: 8.5
-    critic_rating: 8.6
+    critic_rating: 8.5
     label: AA Winner,Planned,Watching
     label.remove: Airing,Ended,Dropped,Paused,Planning
   471497:
@@ -6845,7 +6845,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 6.1
     audience_rating: 6.1
-    critic_rating: 5.7
+    critic_rating: 6.0
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   424536:
@@ -7261,8 +7261,8 @@ metadata:
           Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season
         label: Score,Completed,2026 Fall
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.8
-    audience_rating: 7.1
+        user_rating: 7.1
+    audience_rating: 7.2
     critic_rating: 7.3
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -7909,7 +7909,7 @@ metadata:
         label.remove: Completed,Watching,Dropped,Paused,Planning
         user_rating: 7.0
     audience_rating: 7.0
-    critic_rating: 7.1
+    critic_rating: 7.3
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
   256705:
