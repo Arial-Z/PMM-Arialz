@@ -441,13 +441,13 @@ metadata:
       2:
         title: |-
           Aoashi 2nd Season
-        label: Score,2026 Fall
-        label.remove: Completed,Watching,Dropped,Paused,Planning
+        label: Score,Watching,2026 Fall
+        label.remove: Completed,Dropped,Paused,Planning
         user_rating: 8.4
     audience_rating: 8.2
     critic_rating: 8.2
-    label: Planned,Completed
-    label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
+    label: Planned,Watching
+    label.remove: Airing,Ended,Dropped,Paused,Planning
   453846:
     title: |-
       Apocalypse Hotel
@@ -780,8 +780,8 @@ metadata:
         user_rating: 8.8
     audience_rating: 8.4
     critic_rating: 8.5
-    label: Airing,Completed
-    label.remove: Planned,Ended,Watching,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   79604:
     title: |-
       Black Lagoon
