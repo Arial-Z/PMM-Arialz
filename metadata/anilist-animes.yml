@@ -443,11 +443,11 @@ metadata:
           Aoashi 2nd Season
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.2
-    audience_rating: 8.1
+        user_rating: 8.4
+    audience_rating: 8.2
     critic_rating: 8.2
-    label: Ended,Completed
-    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
+    label: Planned,Completed
+    label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
   453846:
     title: |-
       Apocalypse Hotel
@@ -601,7 +601,7 @@ metadata:
           Bai Yao Pu
         label: Score,Watching,2020 Spring
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 7.0
+        user_rating: 6.9
       2:
         title: |-
           Bai Yao Pu 2
@@ -789,7 +789,7 @@ metadata:
       Black Lagoon
     original_title: |-
       Black Lagoon
-    genre.sync: Action,Adventure,Drama,Thriller,Ensemble Cast,Crime,Guns,Primarily Adult Cast,Seinen,Travel,Pirates,Anti-Hero,Gangs,Mafia,Female Protagonist,Assassins,Foreign,Tomboy,Ships
+    genre.sync: Action,Adventure,Drama,Thriller,Ensemble Cast,Crime,Guns,Primarily Adult Cast,Seinen,Travel,Pirates,Anti-Hero,Gangs,Mafia,Female Protagonist,Assassins,Foreign,Tomboy,Ships,Male Protagonist
     studio: MADHOUSE
     seasons:
       0:
@@ -920,7 +920,7 @@ metadata:
           Boku no Hero Academia
         label: Score,AA Winner,Completed,2016 Spring
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.6
+        user_rating: 7.7
       2:
         title: |-
           Boku no Hero Academia 2
@@ -963,7 +963,7 @@ metadata:
         label: Score,AA Winner,Completed,2025 Fall
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 8.7
-    audience_rating: 7.9
+    audience_rating: 8.0
     critic_rating: 8.0
     label: AA Winner,Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -1112,7 +1112,7 @@ metadata:
       Charlotte
     original_title: |-
       Charlotte
-    genre.sync: Comedy,Drama,Romance,Sci-Fi,Supernatural,Super Power,Time Manipulation,Tragedy,Urban Fantasy,Primarily Teen Cast,Urban,School Club,Male Protagonist,School,Body Swapping,Amnesia,Dissociative Identities,Tsundere,Female Protagonist
+    genre.sync: Comedy,Drama,Romance,Sci-Fi,Supernatural,Super Power,Time Manipulation,Tragedy,Urban,Urban Fantasy,Primarily Teen Cast,School Club,Male Protagonist,School,Body Swapping,Amnesia,Dissociative Identities,Tsundere,Female Protagonist
     studio: P.A.WORKS
     seasons:
       0:
@@ -1583,7 +1583,7 @@ metadata:
     sort_title: |-
       Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL
     original_title: |-
-      Disney Twisted-Wonderland: The Animation
+      Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul
     genre.sync: Adventure,Fantasy,Magic,Primarily Male Cast,Isekai,Male Protagonist,School,Ensemble Cast,Primarily Teen Cast,Animals
     studio: Yumeta Company
     seasons:
@@ -1595,8 +1595,8 @@ metadata:
         user_rating: 6.8
     audience_rating: -6.8
     critic_rating: 6.8
-    label: Planned,Completed
-    label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   452039:
     title: |-
       Dogul Wang
@@ -2283,7 +2283,7 @@ metadata:
       Grand Blue
     original_title: |-
       Grand Blue Dreaming
-    genre.sync: Comedy,Slice of Life,Sports,School Club,Coastal,Slapstick,Nudity,College,Primarily Adult Cast,Seinen,Surreal Comedy,Male Protagonist,Female Protagonist,Scuba Diving,Ensemble Cast
+    genre.sync: Comedy,Slice of Life,Sports,School Club,Coastal,Slapstick,Nudity,College,Primarily Adult Cast,Seinen,Surreal Comedy,Male Protagonist,Scuba Diving,Ensemble Cast,Female Protagonist
     studio: Zero-G
     seasons:
       1:
@@ -3652,7 +3652,7 @@ metadata:
       Kill la Kill
     original_title: |-
       Kill la Kill
-    genre.sync: Action,Comedy,Ecchi,Henshin,Female Protagonist,Revenge,Class Struggle,Surreal Comedy,Nudity,Parody,Dystopian,Tomboy,Super Power,Ojou-sama,Coming of Age,Aliens,Primarily Teen Cast,School,Psychosexual,Orphan,Found Family,Tokusatsu,Meta,Military,Cosmic Horror,Cult,Anti-Hero
+    genre.sync: Action,Comedy,Ecchi,Henshin,Female Protagonist,Revenge,Class Struggle,Surreal Comedy,Nudity,Parody,Dystopian,Tomboy,Super Power,Adoption,Ojou-sama,Coming of Age,Aliens,Primarily Teen Cast,School,Psychosexual,Orphan,Found Family,Tokusatsu,Meta,Military,Cosmic Horror,Cult,Anti-Hero
     studio: TRIGGER
     seasons:
       0:
@@ -3694,7 +3694,7 @@ metadata:
           Kimetsu no Yaiba: Yuukaku-hen
         label: Score,AA Winner,Completed,2022 Winter
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 8.5
+        user_rating: 8.6
       4:
         title: |-
           Kimetsu no Yaiba: Katanakaji no Sato-hen
@@ -3886,7 +3886,7 @@ metadata:
       Kizoku Tensei: Megumareta Umare kara Saikyou no Chikara wo Eru
     original_title: |-
       Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power
-    genre.sync: Action,Adventure,Fantasy,Reincarnation,Royal Affairs,Politics,Conspiracy,Time Skip,Swordplay,Slavery,Magic,Arranged Marriage,Maids,Male Protagonist
+    genre.sync: Action,Adventure,Fantasy,Royal Affairs,Politics,Swordplay,Conspiracy,Time Skip,Male Protagonist,Maids,Arranged Marriage,Kingdom Management,Reincarnation,Magic,Slavery
     studio: CompTown
     seasons:
       1:
@@ -3906,7 +3906,7 @@ metadata:
       Kobayashi-san Chi no Maidragon
     original_title: |-
       Miss Kobayashi's Dragon Maid
-    genre.sync: Comedy,Fantasy,Slice of Life,Found Family,Anthropomorphism,Dragons,Monster Girl,Family Life,Cute Girls Doing Cute Things,Female Protagonist,Primarily Female Cast,Maids,Magic,Episodic,Urban,Reverse Isekai,Isekai,Urban Fantasy,Seinen,Iyashikei,Yuri,Office Lady,Primarily Adult Cast
+    genre.sync: Comedy,Fantasy,Slice of Life,Found Family,Reverse Isekai,Anthropomorphism,Dragons,Monster Girl,Family Life,Cute Girls Doing Cute Things,Female Protagonist,Primarily Female Cast,Maids,Magic,Episodic,Urban,Isekai,Urban Fantasy,Seinen,Yuri,Iyashikei,Office Lady,Primarily Adult Cast
     studio: Kyoto Animation
     seasons:
       0:
@@ -4138,7 +4138,7 @@ metadata:
           Kuroshitsuji: Book of Circus
         label: Score,Completed,2014 Summer
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.8
+        user_rating: 7.9
       4:
         title: |-
           Kuroshitsuji: Kishuku Gakkou-hen
@@ -4151,7 +4151,7 @@ metadata:
         label: Score,Completed,2025 Spring
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 8.1
-    audience_rating: 7.5
+    audience_rating: 7.6
     critic_rating: 7.8
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -4162,7 +4162,7 @@ metadata:
       Kusuriya no Hitorigoto
     original_title: |-
       The Apothecary Diaries
-    genre.sync: Drama,Mystery,Medicine,Female Protagonist,Ancient China,Detective,Drugs,Historical,Conspiracy,Politics,Royal Affairs,Foreign,Work,Primarily Adult Cast,Adoption,Heterosexual,Episodic,Alchemy
+    genre.sync: Drama,Mystery,Medicine,Female Protagonist,Ancient China,Historical,Detective,Drugs,Conspiracy,Politics,Royal Affairs,Foreign,Work,Adoption,Primarily Adult Cast,Heterosexual,Episodic
     studio: OLM
     seasons:
       1:
@@ -4182,8 +4182,8 @@ metadata:
           Kusuriya no Hitorigoto 3rd Season
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 8.5
-    audience_rating: 8.7
+        user_rating: 8.4
+    audience_rating: 8.6
     critic_rating: 8.7
     label: AA Winner,Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
@@ -4972,7 +4972,7 @@ metadata:
           Nanatsu no Taizai
         label: Score,Completed,2014 Fall
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.2
+        user_rating: 7.3
       2:
         title: |-
           Nanatsu no Taizai: Imashime no Fukkatsu
@@ -5218,7 +5218,7 @@ metadata:
       Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisan-kei Majutsu de Na mo na Kimura wo Saikyou no Jousai Toshi ni
     original_title: |-
       Easygoing Territory Defense by the Optimistic Lord
-    genre.sync: Adventure,Fantasy,Reincarnation,Male Protagonist,Kingdom Management,Magic,Isekai,Rural,Medieval,Estranged Family
+    genre.sync: Adventure,Fantasy,Reincarnation,Male Protagonist,Kingdom Management,Magic,Rural,Isekai,Estranged Family,Medieval
     studio: NAZ
     seasons:
       1:
@@ -5581,7 +5581,7 @@ metadata:
       Quanzhi Fashi
     original_title: |-
       Full-Time Magister
-    genre.sync: Action,Fantasy,Magic,Male Protagonist,School,Revenge
+    genre.sync: Action,Fantasy,Magic,Alternate Universe,Male Protagonist,School,Revenge
     studio: Foch
     seasons:
       7:
@@ -5727,7 +5727,7 @@ metadata:
       Re:Zero kara Hajimeru Isekai Seikatsu
     original_title: |-
       Re:ZERO -Starting Life in Another World-
-    genre.sync: Action,Adventure,Drama,Fantasy,Psychological,Romance,Thriller,Time Loop,Time Manipulation,Tragedy,Male Protagonist,Curses,Disability,Seinen,Witch,Magic,Cult,Isekai,Gore,Medieval,Body Horror,Memory Manipulation,Heterosexual,Unrequited Love,Love Triangle
+    genre.sync: Action,Adventure,Drama,Fantasy,Psychological,Romance,Thriller,Time Loop,Time Manipulation,Tragedy,Male Protagonist,Curses,Disability,Seinen,Witch,Isekai,Magic,Cult,Gore,Medieval,Body Horror,Memory Manipulation,Heterosexual,Unrequited Love,Love Triangle
     studio: WHITE FOX
     seasons:
       0:
@@ -6077,7 +6077,7 @@ metadata:
       Sanda
     original_title: |-
       Sanda
-    genre.sync: Action,Drama,Mystery,Male Protagonist,Coming of Age,Female Protagonist,Henshin,Dystopian,Body Image,Shapeshifting,Shounen,Unrequited Love,Super Power,Urban Fantasy,Magic,Primarily Teen Cast,Guns,Love Triangle,Age Gap,Mythology,Boarding School,LGBTQ+ Themes,Fairy Tale,Gore,Snowscape,Tragedy
+    genre.sync: Action,Drama,Mystery,Male Protagonist,Coming of Age,Female Protagonist,Henshin,Dystopian,Body Image,Shapeshifting,Shounen,Unrequited Love,Super Power,Urban Fantasy,Magic,Satire,Primarily Teen Cast,Guns,Love Triangle,Age Gap,Mythology,Boarding School,LGBTQ+ Themes,Fairy Tale,Gore,Snowscape,Tragedy
     studio: Science SARU
     seasons:
       1:
@@ -6537,7 +6537,7 @@ metadata:
       Shingeki no Kyojin
     original_title: |-
       Attack on Titan
-    genre.sync: Action,Drama,Fantasy,Mystery,Kaiju,Revenge,Tragedy,Henshin,Military,Male Protagonist,Primarily Teen Cast,Post-Apocalyptic,Super Power,Survival,Memory Manipulation,Dystopian,Gore,Steampunk,Ensemble Cast,Swordplay,Cannibalism,Espionage,Orphan
+    genre.sync: Action,Drama,Fantasy,Mystery,Kaiju,Revenge,Henshin,Tragedy,Military,Primarily Teen Cast,Male Protagonist,Post-Apocalyptic,Super Power,Survival,Dystopian,Gore,Memory Manipulation,Steampunk,Ensemble Cast,Swordplay,Cannibalism,Espionage,Orphan
     studio: WIT STUDIO
     seasons:
       0:
@@ -6835,7 +6835,7 @@ metadata:
       Sora wa Akai Kawa no Hotori
     original_title: |-
       Red River
-    genre.sync: Action,Adventure,Drama,Fantasy,Romance,Female Protagonist,Shoujo,Conspiracy,Time Manipulation,Politics,Royal Affairs,Historical,Magic,Isekai
+    genre.sync: Action,Adventure,Drama,Fantasy,Romance,Shoujo,Female Protagonist,Conspiracy,War,Time Manipulation,Politics,Royal Affairs,Historical,Isekai,Kingdom Management,Swordplay
     studio: Tatsunoko Production
     seasons:
       1:
@@ -6855,7 +6855,7 @@ metadata:
       Sousou no Frieren
     original_title: |-
       Frieren: Beyond Journey’s End
-    genre.sync: Adventure,Drama,Fantasy,Travel,Magic,Elf,Female Protagonist,Medieval,Philosophy,Time Skip,Found Family,Kuudere,Demons,Episodic,Foreign
+    genre.sync: Adventure,Drama,Fantasy,Travel,Magic,Elf,Female Protagonist,Medieval,Philosophy,Time Skip,Found Family,Kuudere,Demons,Episodic,Foreign,Shounen
     studio: MADHOUSE
     seasons:
       1:
@@ -7159,7 +7159,7 @@ metadata:
       Tengen Toppa Gurren Lagann
     original_title: |-
       Gurren Lagann
-    genre.sync: Action,Comedy,Drama,Mecha,Romance,Sci-Fi,Super Robot,Coming of Age,Found Family,Male Protagonist,Post-Apocalyptic,Dystopian,Space Opera,Travel,Tragedy,War,Aliens,Space,Philosophy,Time Skip,Heterosexual,Politics,Anthropomorphism,Outdoor Activities,Cosmic Horror,Primarily Adult Cast,Henshin
+    genre.sync: Action,Comedy,Drama,Mecha,Romance,Sci-Fi,Super Robot,Coming of Age,Found Family,Male Protagonist,Post-Apocalyptic,Dystopian,Space Opera,Shounen,Travel,Tragedy,War,Aliens,Space,Philosophy,Time Skip,Heterosexual,Politics,Anthropomorphism,Outdoor Activities,Cosmic Horror,Primarily Adult Cast,Henshin
     studio: GAINAX
     seasons:
       0:
@@ -7281,8 +7281,8 @@ metadata:
           Tensei Oujo to Tensai Reijou no Mahou Kakumei
         label: Score,Completed,2023 Winter
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.6
-    audience_rating: 7.6
+        user_rating: 7.5
+    audience_rating: 7.5
     critic_rating: 7.5
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -7568,8 +7568,8 @@ metadata:
         user_rating: 7.8
     audience_rating: 7.7
     critic_rating: 7.8
-    label: Airing,Completed
-    label.remove: Planned,Ended,Watching,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   421994:
     title: |-
       Tomo-chan wa Onnanoko!
@@ -7807,7 +7807,7 @@ metadata:
       Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru
     original_title: |-
       The Exiled Heavy Knight Knows How to Game the System
-    genre.sync: Action,Fantasy,Exiled,Isekai,CGI,Male Protagonist,Reincarnation,Dungeon,Swordplay,Class Struggle,Estranged Family,Fishing,Magic,Gore
+    genre.sync: Action,Fantasy,Exiled,Isekai,Male Protagonist,Reincarnation,CGI,Dungeon,Swordplay,Class Struggle,Estranged Family,Fishing,Magic,Gore
     studio: GoHands
     seasons:
       1:
@@ -7907,8 +7907,8 @@ metadata:
           Uchi no Otouto-domo ga Sumimasen
         label: Score,2026 Summer
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.0
-    audience_rating: 7.0
+        user_rating: 7.1
+    audience_rating: 7.1
     critic_rating: 7.3
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
@@ -7948,7 +7948,7 @@ metadata:
           Uchuu Senkan Yamato 2202: Ai no Senshi-tachi
         label: Score,2017 Winter
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.4
+        user_rating: 7.5
       3:
         title: |-
           Uchuu Senkan Yamato 2205: Aratanaru Tabidachi
@@ -7960,7 +7960,7 @@ metadata:
           Yamato yo Towa ni: REBEL3199
         label: Score,2024 Summer
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 6.7
+        user_rating: 6.8
     audience_rating: 7.4
     critic_rating: 7.8
     label: Ended,Completed
@@ -8154,7 +8154,7 @@ metadata:
       Vivy: Fluorite Eye’s Song
     original_title: |-
       Vivy -Fluorite Eye's Song-
-    genre.sync: Action,Drama,Music,Sci-Fi,Thriller,Artificial Intelligence,Robots,War,Female Protagonist,Time Manipulation,Tragedy,Time Skip,Philosophy,Terrorism,Guns,Primarily Adult Cast,Dystopian,Musical Theater,Cyberpunk,Primarily Female Cast,Anthropomorphism,Kuudere,Conspiracy,Memory Manipulation,Idol
+    genre.sync: Action,Drama,Music,Sci-Fi,Thriller,Artificial Intelligence,War,Robots,Female Protagonist,Time Manipulation,Tragedy,Time Skip,Philosophy,Terrorism,Guns,Primarily Adult Cast,Dystopian,Musical Theater,Cyberpunk,Primarily Female Cast,Anthropomorphism,Kuudere,Conspiracy,Memory Manipulation,Idol
     studio: WIT STUDIO
     seasons:
       1:
@@ -8442,7 +8442,7 @@ metadata:
           Yi Ren Zhi Xia 3
         label: Score,Completed,2020 Spring
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.6
+        user_rating: 6.7
       4:
         title: |-
           Yi Ren Zhi Xia 4
@@ -8461,7 +8461,7 @@ metadata:
         label: Score,Completed,2026 Winter
         label.remove: Watching,Dropped,Paused,Planning
         user_rating: 6.2
-    audience_rating: 6.6
+    audience_rating: 6.7
     critic_rating: 7.0
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -8498,7 +8498,7 @@ metadata:
       Yomi no Tsugai
     original_title: |-
       Daemons of the Shadow Realm
-    genre.sync: Action,Adventure,Comedy,Fantasy,Supernatural,Shounen,Youkai,Proxy Battle,Male Protagonist,Twins,Urban Fantasy,Creature Taming,Found Family,Guns,Anachronism,Archery,Conspiracy,Rural,Demons
+    genre.sync: Action,Adventure,Comedy,Fantasy,Supernatural,Shounen,Youkai,Proxy Battle,Male Protagonist,Twins,Urban Fantasy,Creature Taming,Demons,Found Family,Guns,Anachronism,Archery,Conspiracy,Rural
     studio: bones film
     seasons:
       1:
