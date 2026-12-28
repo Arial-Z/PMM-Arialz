@@ -1570,13 +1570,13 @@ metadata:
       4:
         title: |-
           Diamond no Ace act II: Second Season
-        label: Score,Watching,2026 Fall,2026 Spring
-        label.remove: Completed,Dropped,Paused,Planning
+        label: Score,Completed,2026 Fall,2026 Spring
+        label.remove: Watching,Dropped,Paused,Planning
         user_rating: 8.2
     audience_rating: 8.1
     critic_rating: 8.2
-    label: Ended,Watching
-    label.remove: Planned,Airing,Dropped,Paused,Planning
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   411393:
     title: |-
       Disney Twisted-Wonderland: THE ANIMATION - Season 1: EPISODE of HEARTSLABYUL
@@ -4207,26 +4207,6 @@ metadata:
     critic_rating: 7.1
     label: Ended
     label.remove: Planned,Airing,Completed,Watching,Dropped,Paused,Planning
-  473642:
-    title: |-
-      Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
-    sort_title: |-
-      Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
-    original_title: |-
-      The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
-    genre.sync: Adventure,Comedy,Fantasy,Slice of Life,Surreal Comedy,Slapstick,Found Family,Anachronism,Male Protagonist,Magic,Chibi,Parody,Exiled,Urban Fantasy,Rehabilitation
-    studio: P.A.WORKS
-    seasons:
-      1:
-        title: |-
-          Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
-        label: Score,2026 Fall
-        label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.4
-    audience_rating: 7.4
-    critic_rating: 7.4
-    label: Planned
-    label.remove: Airing,Ended,Completed,Watching,Dropped,Paused,Planning
   469143:
     title: |-
       Let's Go Kaikigumi
@@ -5780,26 +5760,6 @@ metadata:
     critic_rating: 8.5
     label: AA Winner,Planned,Watching
     label.remove: Airing,Ended,Dropped,Paused,Planning
-  475306:
-    title: |-
-      Tensei Goblin Dakedo Shitsumon Aru?
-    sort_title: |-
-      Tensei Goblin Dakedo Shitsumon Aru?
-    original_title: |-
-      So What's Wrong with Getting Reborn as a Goblin?
-    genre.sync: Action,Adventure,Comedy,Drama,Fantasy,Romance,Goblin,Reincarnation,Isekai,Female Harem
-    studio: BAKKKA
-    seasons:
-      1:
-        title: |-
-          Tensei Goblin Dakedo Shitsumon Aru?
-        label: Score,Watching,2026 Fall
-        label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 6.6
-    audience_rating: 6.6
-    critic_rating: 6.6
-    label: Ended,Watching
-    label.remove: Planned,Airing,Completed,Dropped,Paused,Planning
   471497:
     title: |-
       Reiwa no Dara-san
@@ -7274,6 +7234,26 @@ metadata:
     critic_rating: 7.4
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
+  475306:
+    title: |-
+      Tensei Goblin Dakedo Shitsumon Aru?
+    sort_title: |-
+      Tensei Goblin Dakedo Shitsumon Aru?
+    original_title: |-
+      So What's Wrong with Getting Reborn as a Goblin?
+    genre.sync: Action,Adventure,Comedy,Drama,Fantasy,Romance,Goblin,Reincarnation,Isekai,Female Harem
+    studio: BAKKKA
+    seasons:
+      1:
+        title: |-
+          Tensei Goblin Dakedo Shitsumon Aru?
+        label: Score,Completed,2026 Fall
+        label.remove: Watching,Dropped,Paused,Planning
+        user_rating: 6.6
+    audience_rating: 6.6
+    critic_rating: 6.6
+    label: Ended,Completed
+    label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
   434704:
     title: |-
       Tensei Kizoku, Kantei Skill de Nariagaru
@@ -7840,6 +7820,26 @@ metadata:
     critic_rating: 8.0
     label: Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
+  473642:
+    title: |-
+      Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
+    sort_title: |-
+      Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
+    original_title: |-
+      The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life
+    genre.sync: Adventure,Comedy,Fantasy,Slice of Life,Surreal Comedy,Slapstick,Found Family,Anachronism,Male Protagonist,Magic,Chibi,Parody,Exiled,Urban Fantasy,Rehabilitation
+    studio: P.A.WORKS
+    seasons:
+      1:
+        title: |-
+          Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
+        label: Score,Watching,2026 Fall
+        label.remove: Completed,Dropped,Paused,Planning
+        user_rating: 7.4
+    audience_rating: 7.4
+    critic_rating: 7.4
+    label: Planned,Watching
+    label.remove: Airing,Ended,Completed,Dropped,Paused,Planning
   453028:
     title: |-
       Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru
