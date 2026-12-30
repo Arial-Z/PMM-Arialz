@@ -1572,7 +1572,7 @@ metadata:
           Diamond no Ace act II: Second Season
         label: Score,Completed,2026 Fall,2026 Spring
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 8.2
+        user_rating: 8.1
     audience_rating: 8.1
     critic_rating: 8.2
     label: Ended,Completed
@@ -2852,7 +2852,7 @@ metadata:
           Initial D
         label: Score,Completed,2021 Winter,1998 Spring
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 7.7
+        user_rating: 7.8
       2:
         title: |-
           Initial D SECOND STAGE
@@ -3620,8 +3620,8 @@ metadata:
           Kikansha no Mahou wa Tokubetsu desu 2nd Season
         label: Score,Completed,2026 Fall
         label.remove: Watching,Dropped,Paused,Planning
-        user_rating: 6.9
-    audience_rating: 6.9
+        user_rating: 7.1
+    audience_rating: 7.0
     critic_rating: 7.0
     label: Planned,Completed
     label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
@@ -4454,8 +4454,8 @@ metadata:
       1:
         title: |-
           Mahoutsukai no Yome
-        label: Score,AA Winner,Dropped,2017 Fall
-        label.remove: Completed,Watching,Paused,Planning
+        label: Score,AA Winner,Watching,2017 Fall
+        label.remove: Completed,Dropped,Paused,Planning
         user_rating: 7.8
       2:
         title: |-
@@ -4465,8 +4465,8 @@ metadata:
         user_rating: 7.8
     audience_rating: 7.8
     critic_rating: 7.9
-    label: AA Winner,Ended,Dropped
-    label.remove: Planned,Airing,Watching,Paused,Planning
+    label: AA Winner,Ended,Watching
+    label.remove: Planned,Airing,Dropped,Paused,Planning
   369144:
     title: |-
       Mairimashita! Iruma-kun
@@ -6133,8 +6133,8 @@ metadata:
           Sasaki to Pii-chan Season 2
         label: Score,2026 Fall
         label.remove: Completed,Watching,Dropped,Paused,Planning
-        user_rating: 7.0
-    audience_rating: 6.8
+        user_rating: 7.1
+    audience_rating: 6.9
     critic_rating: 7.0
     label: Ended,Completed
     label.remove: Planned,Airing,Watching,Dropped,Paused,Planning
@@ -7373,8 +7373,8 @@ metadata:
           Tensei Shitara Ken Deshita 2nd Season
         label: Score,Watching,2026 Fall
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 7.6
-    audience_rating: 7.5
+        user_rating: 7.5
+    audience_rating: 7.4
     critic_rating: 7.5
     label: Planned,Watching
     label.remove: Airing,Ended,Dropped,Paused,Planning
@@ -7833,13 +7833,13 @@ metadata:
       1:
         title: |-
           Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni "Kyouka Point" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?
-        label: Score,Watching,2026 Fall
-        label.remove: Completed,Dropped,Paused,Planning
+        label: Score,Completed,2026 Fall
+        label.remove: Watching,Dropped,Paused,Planning
         user_rating: 7.4
     audience_rating: 7.4
     critic_rating: 7.4
-    label: Planned,Watching
-    label.remove: Airing,Ended,Completed,Dropped,Paused,Planning
+    label: Planned,Completed
+    label.remove: Airing,Ended,Watching,Dropped,Paused,Planning
   453028:
     title: |-
       Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru
@@ -8658,8 +8658,8 @@ metadata:
           Yozakura-san Chi no Daisakusen 2nd Season
         label: Score,Watching,2026 Fall,2026 Spring
         label.remove: Completed,Dropped,Paused,Planning
-        user_rating: 7.4
-    audience_rating: 7.4
+        user_rating: 7.6
+    audience_rating: 7.5
     critic_rating: 7.5
     label: Ended,Watching
     label.remove: Planned,Airing,Dropped,Paused,Planning
